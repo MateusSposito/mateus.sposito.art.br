@@ -14,8 +14,8 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Avaliou, Ganhou! 🎁 | Mateus Sposito</title>
-    <meta name="description" content="Sua opinião vale desconto! Avalie sua miniatura de diorama e ganhe cupons de desconto.">
+    <title>Área VIP do Cliente 🎁 | Mateus Sposito</title>
+    <meta name="description" content="Benefício exclusivo para clientes: resgate seu cupom de desconto ou encomende uma miniatura sob medida para o seu diorama.">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
@@ -57,6 +57,17 @@
         .mission-badge {
             display: inline-block;
             background-color: #ffc107;
+            color: #1a237e;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            padding: 4px 12px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+        }
+        .support-badge {
+            display: inline-block;
+            background-color: #e0e7ff;
             color: #1a237e;
             font-size: 0.75rem;
             font-weight: 700;
@@ -128,69 +139,64 @@
         <!-- Hero -->
         <section class="mb-12">
             <div class="card p-8 md:p-12 text-center">
-                <h2 class="section-title mb-6">Avaliou, Ganhou! 🎁</h2>
-                <p class="text-xl font-bold text-blue-900 mb-4">SUA OPINIÃO VALE DESCONTO</p>
+                <h2 class="section-title mb-6">Área VIP do Cliente 🏆</h2>
+                <p class="text-xl font-bold text-blue-900 mb-4">OBRIGADO POR ESCOLHER NOSSO TRABALHO ARTESANAL</p>
                 <p class="text-lg text-gray-700 leading-relaxed max-w-2xl mx-auto mb-6">
-                    Faça uma avaliação sincera com foto ou vídeo e ganhe cupons de desconto para usar em suas próximas compras!
+                    Como forma de agradecimento pela sua compra, liberamos dois benefícios exclusivos para ajudar você a deixar seus dioramas e coleções ainda mais incríveis.
                 </p>
                 <p class="text-base italic text-gray-600">
                     "Detalhes que fazem a diferença, feitos artesanalmente no Brasil."
                 </p>
-
-                <!-- Se um dia tiver vídeo de making-of dos dioramas, descomente e troque o ID:
-                <div class="hero-video max-w-2xl mx-auto mt-8">
-                    <iframe src="https://www.youtube.com/embed/SEU_VIDEO_ID" title="Making-of" allowfullscreen></iframe>
-                </div>
-                -->
             </div>
         </section>
 
-        <!-- Missão 1: Avaliação no ML -->
+        <!-- Opção 1: Cupom VIP sem fricção -->
         <section class="mb-6">
-            <div class="card p-8 md:p-10">
-                <span class="mission-badge">MISSÃO 1 · 5% OFF</span>
-                <h3 class="text-2xl font-bold text-blue-900 mb-3">Avaliação no Mercado Livre ⭐</h3>
+            <div class="card p-8 md:p-10 border-t-4 border-yellow-400">
+                <span class="mission-badge">BENEFÍCIO 1 · SEM BUROCRACIA</span>
+                <h3 class="text-2xl font-bold text-blue-900 mb-3">Resgate 10% OFF na Próxima Compra 🎁</h3>
+                <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                    Sem precisar postar nada nem tirar prints: basta clicar no botão abaixo para falar direto conosco no WhatsApp e garantir seu <strong>cupom exclusivo de 10% de desconto</strong> para usar em novas peças (válido por 30 dias).
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <a class="btn-primary" href="https://wa.me/5516981421819?text=Oi%20Mateus!%20Comprei%20uma%20miniatura%20e%20vim%20resgatar%20meu%20cupom%20VIP%20de%2010%25%20OFF!" target="_blank">Resgatar Meu Cupom no WhatsApp</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Opção 2: Encomenda Sob Medida -->
+        <section class="mb-6">
+            <div class="card p-8 md:p-10 border-t-4 border-blue-900">
+                <span class="mission-badge">BENEFÍCIO 2 · DIRETO COM O ESCULTOR</span>
+                <h3 class="text-2xl font-bold text-blue-900 mb-3">Projetos Sob Medida e Escalas Especiais 🛠️</h3>
                 <p class="text-lg text-gray-700 leading-relaxed mb-5">
-                    Avalie o produto que você recebeu no Mercado Livre com foto ou vídeo e nos envie o print da sua avaliação.
+                    Não encontrou a peça exata que imaginou para o seu cenário? Precisa de uma miniatura em uma escala específica ou um item totalmente exclusivo?
+                </p>
+                <p class="text-base text-gray-600 leading-relaxed mb-6">
+                    Desenvolvemos peças personalizadas do zero sob encomenda para o seu projeto.
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <a class="btn-ghost" href="https://wa.me/5516981421819?text=Oi%20Mateus!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento%20para%20uma%20miniatura%20sob%20medida%20para%20meu%20diorama." target="_blank">Orçar Peça Personalizada</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pedido de Apoio: Avaliação no ML (Sem troca por desconto = 100% dentro das regras) -->
+        <section class="mb-6">
+            <div class="card p-8 md:p-10 border border-blue-100 bg-blue-50/30">
+                <span class="support-badge">APOIE O TRABALHO NACIONAL</span>
+                <h3 class="text-2xl font-bold text-blue-900 mb-3">Curtiu o acabamento? Deixe sua opinião no Mercado Livre ⭐</h3>
+                <p class="text-lg text-gray-700 leading-relaxed mb-5">
+                    Somos um ateliê familiar e sua avaliação sincera ajuda muito outros colecionadores a confiarem no nosso trabalho. Se puder deixar uma foto da peça, ficaremos imensamente gratos:
                 </p>
                 <ol class="list-decimal list-inside text-gray-700 space-y-2 mb-6 text-base">
-                    <li>Abra o app do ML e toque em <strong>Compras</strong>;</li>
-                    <li>Toque na sua compra e em <strong>"Avaliar"</strong>;</li>
-                    <li>Escolha <strong>avaliar com foto ou vídeo</strong> e deixe um comentário;</li>
-                    <li><strong>Tire um print</strong> da avaliação publicada e envie pelo WhatsApp no botão abaixo.</li>
+                    <li>Abra o app do Mercado Livre e acesse <strong>Compras</strong>;</li>
+                    <li>Selecione o pedido da sua miniatura e toque em <strong>"Opinar sobre o produto"</strong>;</li>
+                    <li>Deixe seu comentário (e uma foto, se quiser mostrar como ficou!).</li>
                 </ol>
                 <div class="flex flex-wrap gap-3">
-                    <a class="btn-primary" href="https://wa.me/5516981421819?text=Oi!%20Avaliei%20minha%20miniatura%20de%20diorama%20com%20foto%20no%20ML!%20Segue%20o%20print%20para%20receber%20meu%20cupom." target="_blank">Já avaliei! Quero meu cupom</a>
-                    <a class="btn-ghost" href="https://www.mercadolivre.com.br/" target="_blank">Abrir o ML</a>
+                    <a class="btn-ghost" href="https://www.mercadolivre.com.br/" target="_blank">Abrir Minhas Compras no ML</a>
                 </div>
-            </div>
-        </section>
-
-        <!-- Missão 2: Post no Instagram -->
-        <section class="mb-6">
-            <div class="card p-8 md:p-10">
-                <span class="mission-badge">MISSÃO 2 · +5% OFF</span>
-                <h3 class="text-2xl font-bold text-blue-900 mb-3">Post no Instagram 📸</h3>
-                <p class="text-lg text-gray-700 leading-relaxed mb-5">
-                    Publique uma foto ou vídeo do produto no seu Instagram, marque nosso perfil
-                    <span class="hashtag">@sposito.art.br</span> e nos envie o <strong>print da publicação</strong> pelo WhatsApp.
-                </p>
-                <div class="flex flex-wrap gap-3 mb-5">
-                    <a class="btn-primary" href="https://wa.me/5516981421819?text=Oi!%20Postei%20minha%20miniatura%20de%20diorama%20no%20Instagram!%20Segue%20o%20print%20para%20receber%20meu%20cupom." target="_blank">Já postei! Quero meu cupom</a>
-                    <a class="btn-ghost" href="https://instagram.com/sposito.art.br" target="_blank">Ver o perfil</a>
-                </div>
-                <p class="text-gray-700 italic">
-                    Completou as duas missões? Seu desconto chega a <strong class="text-blue-900">10% OFF</strong>. 🏆
-                </p>
-            </div>
-        </section>
-
-        <!-- Aviso de validade dos cupons -->
-        <section class="mb-6">
-            <div class="card p-6 md:p-8 bg-yellow-50 border-l-4 border-yellow-400">
-                <p class="text-gray-800 text-base">
-                    ⏳ <strong>Atenção:</strong> todos os cupons têm validade de <strong>30 dias</strong> a partir da data de envio no WhatsApp. Use dentro do prazo!
-                </p>
             </div>
         </section>
 
@@ -201,7 +207,7 @@
                 <p class="text-lg text-gray-700 leading-relaxed mb-5">
                     Confira outras miniaturas em diversas escalas compatíveis com suas coleções.
                 </p>
-                <a class="btn-ghost" href="https://www.mercadolivre.com.br/pagina/spositoartbr" target="_blank">Ver Catálogo Completo no Mercado Livre</a>
+                <a class="btn-ghost" href="https://lista.mercadolivre.com.br/_CustId_3092494021" target="_blank">Ver Catálogo Completo no Mercado Livre</a>
             </div>
         </section>
 
@@ -212,8 +218,16 @@
                     <div class="text-3xl mb-3">🏅</div>
                     <p class="text-sm font-semibold text-gray-700">Produtos feitos com muito capricho</p>
                 </div>
-                <div class="card p-6">
-                    <div class="text-3xl mb-3">🇧🇷</div>
+                <div class="card p-6 flex flex-col items-center">
+                    <div class="mb-3 flex justify-center items-center h-9">
+                        <!-- Bandeira do Brasil em SVG para funcionar em qualquer navegador/Windows -->
+                        <svg class="w-10 h-7 rounded shadow-sm" viewBox="0 0 72 50" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="72" height="50" fill="#009c3b"/>
+                            <polygon points="36,5 67,25 36,45 5,25" fill="#ffdf00"/>
+                            <circle cx="36" cy="25" r="11" fill="#002776"/>
+                            <path d="M 25.5,27.5 Q 36,21.5 46.5,27.5" stroke="#ffffff" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
                     <p class="text-sm font-semibold text-gray-700">Desenvolvidos e produzidos artesanalmente no Brasil</p>
                 </div>
                 <div class="card p-6">
@@ -222,11 +236,11 @@
                 </div>
                 <div class="card p-6">
                     <div class="text-3xl mb-3">❤️</div>
-                    <p class="text-sm font-semibold text-gray-700">Feito para quem é apaixonado por dioramas</p>
+                    <p class="text-sm font-semibold text-gray-700">Feito para quem é apaixonado por miniaturas</p>
                 </div>
             </div>
             <p class="text-center text-gray-600 italic mt-6">
-                Sua opinião faz toda a diferença para nós e para outros modelistas. Muito obrigado! ♥
+                Seu apoio faz toda a diferença para continuarmos criando. Muito obrigado! ♥
             </p>
         </section>
 
