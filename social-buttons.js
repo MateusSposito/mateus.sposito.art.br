@@ -32,7 +32,7 @@ function renderSocialButtons() {
         },
         {
             name: 'Mercado Livre',
-            url: 'https://www.mercadolivre.com.br/pagina/spositoartbr',
+            url: 'https://lista.mercadolivre.com.br/_CustId_3092494021',
             bgColor: '#FFE600',
             textColor: 'text-gray-900',
             icon: '' 
